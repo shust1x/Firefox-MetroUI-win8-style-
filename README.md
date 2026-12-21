@@ -1,5 +1,5 @@
 # Firefox-MetroUI-win8-style-
-это небольшой код на ксс который я навайбкодил (да, очередной нейрослоп) который делает из лисы дизайн Metro/ModernUI
+это небольшой код на CSS который я навайбкодил (да, очередной нейрослоп) который делает из лисы дизайн Metro/ModernUI
 
 PROJECT Fire8
 
@@ -15,3 +15,11 @@ PROJECT Fire8
 Шрифт Selawik необязателен, без него будет Segoe UI.
 Обновления Firefox могут ломать часть стилей.
 Огромная благодарность Claude от Anthropic!
+
+Скриншоты:
+<img width="1919" height="1037" alt="изображение" src="https://github.com/user-attachments/assets/0d60ee47-d4b5-49d9-b13b-be93e8ff3485" />
+<img width="1917" height="929" alt="изображение" src="https://github.com/user-attachments/assets/a7cdfd87-a91b-4465-85d9-b666e375e144" />
+<img width="1919" height="923" alt="изображение" src="https://github.com/user-attachments/assets/879dec33-ccb4-47dd-b288-3631a5cfb738" />
+
+
+
