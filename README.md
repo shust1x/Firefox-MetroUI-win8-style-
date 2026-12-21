@@ -8,7 +8,7 @@ PROJECT Fire8
 ## Установка
 1. В about:config включите toolkit.legacyUserProfileCustomizations.stylesheets.
 2. Откройте about:support → «Папка профиля».
-3. Скопируйте файлы в папку chrome и перезапустите Firefox.
+3. Распакуйте Fire8.zip в папку chrome (если её нет, создайте) и перезапустите Firefox.
 
 Изменения: Spotify, YouTube, Lis-Skins и telegram-web изменен в стиле fire8
 
