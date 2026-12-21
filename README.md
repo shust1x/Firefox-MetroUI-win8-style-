@@ -4,7 +4,7 @@
 моя первая работа на гите, не судите строго ow<
 PROJECT Fire8
 
-Тема для Firefox в стиле Metro (Windows 8).
+(Тема для Firefox в стиле Metro (Windows 8).)
 
 ## Установка
 1. В about:config включите toolkit.legacyUserProfileCustomizations.stylesheets.
