@@ -10,6 +10,8 @@ PROJECT Fire8
 2. Откройте about:support → «Папка профиля».
 3. Скопируйте файлы в папку chrome и перезапустите Firefox.
 
+Изменения: Spotify, YouTube, Lis-Skins и telegram-web изменен в стиле fire8
+
 Шрифт Selawik необязателен, без него будет Segoe UI.
 Обновления Firefox могут ломать часть стилей.
 Огромная благодарность Claude от Anthropic!
