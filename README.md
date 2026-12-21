@@ -1,6 +1,7 @@
 # Firefox-MetroUI-win8-style-
 это небольшой код на CSS который я навайбкодил (да, очередной нейрослоп) который делает из лисы дизайн Metro/ModernUI
 
+моя первая работа на гите, не судите строго ow<
 PROJECT Fire8
 
 Тема для Firefox в стиле Metro (Windows 8).
@@ -22,6 +23,8 @@ PROJECT Fire8
 <img width="1919" height="923" alt="изображение" src="https://github.com/user-attachments/assets/879dec33-ccb4-47dd-b288-3631a5cfb738" />
 <img width="1919" height="929" alt="изображение" src="https://github.com/user-attachments/assets/7fc7607c-988d-4a85-802d-aca5d1ca0203" />
 <img width="1919" height="931" alt="изображение" src="https://github.com/user-attachments/assets/dfffa8e2-e6d9-4ed1-b01b-62e186d6a364" />
+<img width="1917" height="929" alt="изображение" src="https://github.com/user-attachments/assets/760356cc-1016-4eca-b907-db9f7541f8d2" />
+<img width="1918" height="922" alt="изображение" src="https://github.com/user-attachments/assets/02fa3fef-9146-481e-9c88-3e3571b14546" />
 
 
 
