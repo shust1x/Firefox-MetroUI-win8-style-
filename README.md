@@ -20,6 +20,9 @@ PROJECT Fire8
 <img width="1919" height="1037" alt="изображение" src="https://github.com/user-attachments/assets/0d60ee47-d4b5-49d9-b13b-be93e8ff3485" />
 <img width="1917" height="929" alt="изображение" src="https://github.com/user-attachments/assets/a7cdfd87-a91b-4465-85d9-b666e375e144" />
 <img width="1919" height="923" alt="изображение" src="https://github.com/user-attachments/assets/879dec33-ccb4-47dd-b288-3631a5cfb738" />
+<img width="1919" height="929" alt="изображение" src="https://github.com/user-attachments/assets/7fc7607c-988d-4a85-802d-aca5d1ca0203" />
+<img width="1919" height="931" alt="изображение" src="https://github.com/user-attachments/assets/dfffa8e2-e6d9-4ed1-b01b-62e186d6a364" />
+
 
 
 
