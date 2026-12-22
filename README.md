@@ -7,9 +7,10 @@ PROJECT Fire8
 (Тема для Firefox в стиле Metro (Windows 8).)
 
 ## Установка
-1. В about:config включите toolkit.legacyUserProfileCustomizations.stylesheets.
-2. Откройте about:support → «Папка профиля».
-3. Распакуйте Fire8.zip в папку chrome (если её нет, создайте) и перезапустите Firefox.
+1. Скачайте Fire8.zip
+2. В about:config включите toolkit.legacyUserProfileCustomizations.stylesheets.
+3. Откройте about:support → «Папка профиля».
+4. Распакуйте Fire8.zip в папку chrome (если её нет, создайте) и перезапустите Firefox.
 
 Изменения: Spotify, YouTube, Lis-Skins и telegram-web изменен в стиле fire8
 
